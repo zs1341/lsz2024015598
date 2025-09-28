@@ -1,0 +1,761 @@
+/* 输入框聚焦时不显示轮廓线 */
+input {
+  outline: none;
+}
+input[type="email"]:focus::placeholder {
+  transition: 0.3s;
+  color: transparent; /* 聚焦时占位符颜色变为透明 */
+}
+input[type="text"]:focus::placeholder {
+  transition: 0.3s;
+  color: transparent; /* 聚焦时占位符颜色变为透明 */
+}
+body
+{
+  margin: 0;
+}
+/* 按钮鼠标悬停时显示指针光标 */
+button {
+  cursor: pointer;
+}
+.kb
+{
+  height: 120px;
+}
+/* 定义flex容器的样式，用于布局顶部导航栏 */
+.flex-container {
+  display: flex; /* 启用flex布局 */
+  flex-direction: row; /* 子项水平排列 */
+  flex-wrap: nowrap; /* 不允许子项换行 */
+  justify-content: space-between; /* 子项之间的间距平均分布 */
+  align-items: center; /* 子项在交叉轴上居中对齐 */
+  background-color: white; /* 背景颜色为白色 */
+  position: fixed; /* 固定定位 */
+  width: 100%; /* 宽度为100% */
+  height: 130px; /* 高度为130px */
+  z-index: 10; /* 堆叠顺序为10 */
+  top: 0; /* 顶部位置为0 */
+  left: 0; /* 左侧位置为0 */
+  box-shadow: 0 0px 10px 5px rgba(0, 0, 0, 0.2); /* 阴影效果 */
+}
+
+/* 定义水平分割线的样式 */
+hr {
+  background: linear-gradient(to right, #50e590 50%, #0796c6 120%); /* 渐变背景色 */
+  border: 0; /* 无边框 */
+  margin-top: 30px; /* 上外边距为30px */
+  margin-bottom: 30px; /* 下外边距为30px */
+  height: 3px; /* 高度为3px */
+}
+
+/* 定义超链接的样式，去除下划线 */
+a {
+  text-decoration: none;
+}
+
+/* 定义.center类的样式，用于居中显示logo */
+.center {
+  flex-grow: 2; /* flex-grow属性为2 */
+  display: flex; /* 使用flex布局 */
+  justify-content: center; /* 水平居中 */
+  align-items: center; /* 垂直居中 */
+  width: 200px; /* 宽度为200px */
+  position: relative; /* 相对定位 */
+  left: -130px; /* 左移130px */
+}
+
+/* 定义.side类的样式，用于侧边栏 */
+.side {
+  flex-grow: 1; /* flex-grow属性为1 */
+  display: flex; /* 使用flex布局 */
+  justify-content: center; /* 水平居中 */
+  align-items: center; /* 垂直居中 */
+}
+
+/* 定义无序列表的样式，移除默认的外边距和内边距 */
+ul {
+  margin: 0%;
+  padding: 0%;
+}
+
+/* 定义列表项的样式，移除列表项的默认样式 */
+li {
+  list-style-type: none;
+}
+
+/* 定义.daohang类的样式，用于导航链接 */
+.daohang {
+  line-height: normal; /* 行高为正常 */
+  text-align: center; /* 文本居中 */
+  display: inline-block; /* 内联块级元素 */
+  margin: 0 20px; /* 外边距为0 20px */
+  position: relative; /* 相对定位 */
+}
+
+/* 定义.daohang类中的i元素的样式 */
+.daohang i {
+  font-size: 12px; /* 字体大小为12px */
+  padding-left: 5px; /* 左内边距为5px */
+}
+
+/* 定义.xia类的样式，用于首页链接 */
+.xia {
+  line-height: normal; /* 行高为正常 */
+  text-align: center; /* 文本居中 */
+  display: inline-block; /* 内联块级元素 */
+  margin: 0 20px; /* 外边距为0 20px */
+  position: relative; /* 相对定位 */
+}
+
+/* 定义.xia类中的a元素的样式 */
+.xia a {
+  color: #51E590; /* 文本颜色为#51E590 */
+  border-bottom: 5px solid #51E590; /* 底部边框为5px */
+  padding-bottom: 50px; /* 下内边距为50px */
+}
+
+/* 定义.daohang类中的a元素的样式 */
+.daohang a {
+  color: black; /* 文本颜色为黑色 */
+  padding-bottom: 50px; /* 下内边距为50px */
+}
+
+/* 定义.daohang类中的a元素悬停时的样式 */
+.daohang a:hover {
+  color: #51E590; /* 文本颜色为#51E590 */
+  border-bottom: 5px solid #51E590; /* 底部边框为5px */
+  padding-bottom: 50px; /* 下内边距为50px */
+}
+
+/* 定义.dropdown类的样式，用于下拉菜单 */
+.dropdown {
+  position: relative; /* 相对定位 */
+  display: inline-block; /* 内联块级元素 */
+  line-height: normal; /* 行高为正常 */
+  text-align: center; /* 文本居中 */
+  margin: 0 20px; /* 外边距为0 20px */
+}
+.fas:hover
+{
+  color: #51E590;
+}
+.dropdown:hover, .dropdown:hover + .fas
+{
+  color: #51E590;
+}
+/* 定义.dropdown类中的a元素的样式 */
+.dropdown a {
+  color: black; /* 文本颜色为黑色 */
+  padding-bottom: 50px; /* 下内边距为50px */
+}
+
+/* 定义.dropdown类中的a元素悬停时的样式 */
+.dropdown a:hover {
+  color: #51E590; /* 文本颜色为#51E590 */
+  border-bottom: 5px solid #51E590; /* 底部边框为5px */
+  padding-bottom: 50px; /* 下内边距为50px */
+}
+
+/* 定义.dropdown-content1类的样式，用于下拉菜单内容 */
+.dropdown-content1 {
+  display: none; /* 默认不显示 */
+  position: absolute; /* 绝对定位 */
+  top: 75px; /* 顶部位置为75px */
+  right: -200px; /* 右侧位置为-200px */
+  width: 250px; /* 宽度为250px */
+  background-color: white; /* 背景颜色为白色 */
+  border-radius: 5px; /* 边框圆角为5px */
+  padding: 5px 28px; /* 内边距为5px 28px */
+  z-index: 1; /* 堆叠顺序为1 */
+  box-shadow: 0 0px 3px 1px rgba(0, 0, 0, 0.2); /* 阴影效果 */
+}
+
+/* 定义.dropdown悬停时.dropdown-content1类的样式 */
+.dropdown:hover .dropdown-content1 {
+  display: flex; /* 显示 */
+  flex-direction: column; /* 子项垂直排列 */
+  flex-wrap: nowrap; /* 不允许换行 */
+  align-items: flex-start; /* 子项左对齐 */
+}
+
+/* 定义.dropdown-content1类中的a元素的样式 */
+.dropdown-content1 a {
+  color: #25252c; /* 文本颜色为#25252c */
+  padding: 12px 16px; /* 内边距为12px 16px */
+  font-weight: 300; /* 字体粗细为300 */
+  text-decoration: none; /* 无下划线 */
+  display: block; /* 块级元素 */
+}
+
+/* 定义.dropdown-content1类中的a元素悬停时的样式 */
+.dropdown-content1 a:hover {
+  color: #3590C4; /* 文本颜色为#3590C4 */
+  padding-bottom: 12px; /* 下内边距为12px */
+  border: 0; /* 无边框 */
+}
+
+/* 定义.dropdown-content2类的样式，用于下拉菜单内容 */
+.dropdown-content2 {
+  display: none; /* 默认不显示 */
+  position: absolute; /* 绝对定位 */
+  top: 75px; /* 顶部位置为75px */
+  left: -190px; /* 左侧位置为-190px */
+  background-color: white; /* 背景颜色为白色 */
+  border-radius: 5px; /* 边框圆角为5px */
+  padding: 10px 40px 30px; /* 内边距为10px 40px 30px */
+  width: 1100px; /* 宽度为1100px */
+  z-index: 1; /* 堆叠顺序为1 */
+  box-shadow: 0 0px 3px 1px rgba(0, 0, 0, 0.2); /* 阴影效果 */
+}
+
+/* 定义.dropdown-content2类中的a元素的样式 */
+.dropdown-content2 a {
+  color: #25252c; /* 文本颜色为#25252c */
+  font-weight: 300; /* 字体粗细为300 */
+  padding: 12px 16px; /* 内边距为12px 16px */
+  text-decoration: none; /* 无下划线 */
+  display: block; /* 块级元素 */
+}
+
+/* 当鼠标悬停在.dropdown-content2类的<a>元素上时，改变文本颜色、底部填充和边框 */
+.dropdown-content2 a:hover {
+  color: #3590C4; /* 文本颜色变为 #3590C4 */
+  padding-bottom: 12px; /* 下方填充为 12px */
+  border: 0; /* 边框宽度为 0，即无边框 */
+}
+
+/* 当鼠标悬停在.dropdown类的元素上时，显示其下的.dropdown-content2，并设置其子项的间距 */
+.dropdown:hover .dropdown-content2 {
+  display: flex; /* 显示元素，使用弹性盒模型 */
+  justify-content: space-between; /* 子项之间的间距平均分布 */
+}
+
+/* 设置.cm类的布局和对齐方式 */
+.cm {
+  display: flex; /* 使用弹性盒模型 */
+  flex-direction: column; /* 子项垂直排列 */
+  align-items: flex-start; /* 子项在交叉轴的起始位置对齐 */
+}
+
+/* 设置.y1类的样式，用于按钮或链接 */
+.y1 {
+  display: flex; /* 使用弹性盒模型 */
+  position: relative; /* 相对定位 */
+  right: 30px; /* 向右偏移 30px */
+  justify-content: center; /* 水平居中 */
+  align-items: center; /* 垂直居中 */
+  width: 120px; /* 宽度为 120px */
+  padding: 10px; /* 内边距为 10px */
+  border-radius: 30px; /* 边框圆角为 30px */
+  border: 3px solid #EDEDED; /* 边框宽度为 3px，颜色为 #EDEDED */
+  color: black; /* 文本颜色为黑色 */
+}
+
+/* 当鼠标悬停在.y1上时，改变其边框颜色、文本颜色和背景颜色 */
+.y1:hover {
+  border-color: #3590C4; /* 边框颜色变为 #3590C4 */
+  color: white; /* 文本颜色变为白色 */
+  background-color: #3590C4; /* 背景颜色变为 #3590C4 */
+}
+
+/* 设置.search-container类的样式，用于搜索框的容器 */
+.search-container {
+  position: relative; /* 相对定位 */
+  display: inline-block; /* 内联块级元素 */
+  top: 8px; /* 向上偏移 8px */
+  height: 50px; /* 高度为 50px */
+  width: 50px; /* 宽度为 50px */
+}
+
+/* 设置.search-button类的样式，用于搜索按钮 */
+.search-button {
+  background-color: transparent; /* 背景颜色透明 */
+  color: black; /* 文本颜色为黑色 */
+  border: none; /* 无边框 */
+  border-radius: 50%; /* 边框圆角为 50%，形成圆形 */
+  width: 40px; /* 宽度为 40px */
+  height: 40px; /* 高度为 40px */
+  cursor: pointer; /* 鼠标悬停时显示指针 */
+  font-size: 18px; /* 字体大小为 18px */
+  display: flex; /* 使用弹性盒模型 */
+  justify-content: center; /* 水平居中 */
+  align-items: center; /* 垂直居中 */
+  position: absolute; /* 绝对定位 */
+  top: 0; /* 顶部位置为 0 */
+  right: 40px; /* 右侧偏移 40px */
+  transition: background-color 2s; /* 背景颜色渐变时间为 2 秒 */
+}
+
+/* 当鼠标悬停在.search-button上时，改变文本颜色 */
+.search-button:hover {
+  background-color: transparent; /* 背景颜色保持透明 */
+  color: #51E590; /* 文本颜色变为 #51E590 */
+}
+
+/* 设置.search-box类的样式，用于搜索输入框 */
+.search-box {
+  display: none; /* 默认不显示 */
+  padding: 10px; /* 内边距为 10px */
+  border: 2px solid #ccc; /* 边框宽度为 2px，颜色为 #ccc */
+  border-radius: 30px; /* 边框圆角为 30px */
+  font-size: 16px; /* 字体大小为 16px */
+  width: 300px; /* 宽度为 300px */
+  position: absolute; /* 绝对定位 */
+  top: 55px; /* 顶部位置为 55px */
+  right: 45px; /* 右侧偏移 45px */
+}
+/* .img 类定义了一个图片容器的样式 */
+.img {
+  height: 60px; /* 高度设置为60px */
+  justify-content: center; /* 使用Flex布局，水平居中 */
+  align-items: center; /* 使用Flex布局，垂直居中 */
+}
+
+/* .image-container 类定义了一个相对定位的容器，用于包含图像和文本 */
+.image-container {
+  position: relative; /* 设置为相对定位，以便子元素可以绝对定位 */
+  overflow: hidden; /* 防止图片超出容器 */
+  margin: 0; /* 移除容器与页面左右的间距 */
+  width: 100%; /* 容器宽度设置为页面的100% */
+  height: 600px; /* 容器高度固定为600px */
+}
+
+/* .full-width-image 类确保图像宽度铺满整个容器，高度自动调整以保持比例 */
+.full-width-image {
+  width: 100%; /* 图片宽度设置为容器的100% */
+  height: auto; /* 高度自动，保持图片比例 */
+  object-fit: cover; /* 确保图片等比例缩放 */
+}
+
+/* .image-text 类定义了图像上的主文本样式 */
+.image-text {
+  position: absolute; /* 绝对定位，相对于.image-container */
+  top: 50%; /* 垂直居中 */
+  left: 50%; /* 水平居中 */
+  transform: translate(-50%, -50%); /* 使用变换来精确居中 */
+  color: white; /* 文字颜色为白色 */
+  font-size: 52px; /* 文字大小为52px */
+  font-weight: bold; /* 文字加粗 */
+}
+
+/* .image-text2 类定义了图像上的次文本样式 */
+.image-text2 {
+  position: absolute; /* 绝对定位，相对于.image-container */
+  top: 70%; /* 从顶部开始70%的位置 */
+  left: 50%; /* 水平居中 */
+  transform: translate(-50%, -50%); /* 使用变换来精确居中 */
+  color: white; /* 文字颜色为白色 */
+  font-size: 20px; /* 文字大小为20px */
+}
+
+/* .containerA 类定义了一个网格布局的容器，分为两列 */
+.containerA {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 定义两列，宽度占比为1:1 */
+  grid-gap: 50px; /* 网格间距 */
+  height: 600px; /* 容器高度 */
+}
+
+/* .image-container1 类定义了图片容器的样式 */
+.image-container1 {
+  margin-left: 120px; /* 左边距 */
+  margin-top: 100px; /* 上边距 */
+  margin-bottom: 40px; /* 下边距 */
+  max-width: 100%; /* 确保图片不会超出容器宽度 */
+  height: auto; /* 保持图片比例 */
+}
+
+/* .text-container 类中的h3标签样式 */
+.text-container h3 {
+  margin-top: 100px; /* 上边距 */
+  margin-bottom: 30px; /* 下边距 */
+  font-size: 22px; /* 字体大小 */
+}
+
+/* .text-container 类中的p标签样式 */
+.text-container p {
+  margin-bottom: 30px; /* 下边距 */
+  font-size: 20px; /* 字体大小 */
+}
+
+/* .containerB 类定义了一个网格布局的容器，分为四列 */
+.containerB {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr; /* 定义四列，宽度占比为1:1:1:1 */
+  grid-gap: 20px; /* 网格间距 */
+  height: 400px; /* 容器高度 */
+  background-color: ghostwhite; /* 背景颜色 */
+}
+
+/* .containerB 类中的div元素样式 */
+.containerB > div {
+  background-color: white; /* 小盒子的背景颜色 */
+  padding: 20px; /* 小盒子的内边距 */
+  border: 1px; /* 边框宽度 */
+  box-sizing: border-box; /* 确保内边距和边框不会增加小盒子的总宽度 */
+  margin-top: 60px; /* 上边距 */
+  margin-bottom: 60px; /* 下边距 */
+}
+
+/* .containerC 类定义了一个网格布局的容器，分为四列 */
+.containerC {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr; /* 定义四列，宽度占比为1:1:1:1 */
+  grid-gap: 20px; /* 网格间距 */
+  height: 800px; /* 容器高度 */
+}
+
+/* .containerC 类中的img元素样式 */
+.containerC img {
+  border-radius: 50%; /* 图片边框圆角为50%，形成圆形 */
+}
+
+/* .box1 类定义了一个网格布局的容器，分为两行 */
+.box1 {
+  display: grid;
+  grid-template-rows: auto auto; /* 使用auto让行高根据内容自适应 */
+}
+
+/* .box1 类中的img元素后的p标签样式 */
+.box1 img + p {
+  margin-top: 20px; /* 图片与第一个p标签之间的间距 */
+}
+
+/* .box1 类中的p标签样式 */
+.box1 p {
+  margin-left: 100px; /* 左边距 */
+}
+
+/* 定义hr标签的样式，用于页面装饰 */
+hr {
+  height: 2px; /* 横线的高度 */
+  background-image: linear-gradient(to right, #90EE90, #87CEFA); /* 从浅绿到浅蓝的渐变 */
+  border: none; /* 移除默认的边框 */
+}
+
+/* .learn-more-container 类定义了“了解更多”按钮的容器样式 */
+.learn-more-container {
+  margin-top: 20px; /* 上边距 */
+  text-align: left; /* 文字左对齐 */
+  margin-left: 20px; /* 左边距 */
+}
+
+/* .learn-more-ellipse 类定义了“了解更多”按钮的样式 */
+.learn-more-ellipse {
+  display: inline-block; /* 行内块元素 */
+  padding: 15px 56px; /* 内边距 */
+  background-color: white; /* 背景色 */
+  color: black; /* 文字颜色 */
+  border: 2px solid black; /* 边框 */
+  border-radius: 25px; /* 圆角 */
+  font-size: 16px; /* 字体大小 */
+  text-decoration: none; /* 无下划线 */
+  transition: background-color 0.3s ease, border-color 0.3s ease; /* 过渡效果 */
+}
+
+/* .learn-more-ellipse 类在鼠标悬停时的样式 */
+.learn-more-ellipse:hover {
+  background-color: #e0f7fa; /* 悬停时背景色 */
+  border-color: #000000; /* 悬停时边框颜色 */
+}
+
+/* 再次定义hr标签的样式，用于页面装饰 */
+hr {
+  height: 2px; /* 横线的高度 */
+  background-image: linear-gradient(to right, #90EE90, #87CEFA); /* 从浅绿到浅蓝的渐变 */
+  border: none; /* 移除默认的边框 */
+}
+
+/* .containerD 类定义了一个自动高度的容器，背景颜色为黑色 */
+.containerD {
+  height: auto; /* 高度自动调整 */
+  background-color: #000000; /* 背景颜色 */
+  margin-top: 0px; /* 上边距 */
+}
+
+/* .box2 类定义了一个网格布局的容器，分为三列 */
+.box2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 创建三个等宽的列 */
+  grid-gap: 10px; /* 网格间距 */
+}
+
+/* .box3 类定义了盒子的样式 */
+.box3 {
+  margin-bottom: 0px; /* 移除下边距 */
+  position: relative; /* 相对定位 */
+}
+
+/* .box3 类中最后一个元素的样式，移除下边距 */
+.box3:last-child {
+  margin-bottom: 0; /* 移除下边距 */
+}
+
+/* .box3 类中的img元素样式 */
+.box3 img {
+  width: 100%; /* 图片宽度填满容器 */
+  height: auto; /* 高度自动调整 */
+  display: block; /* 移除图片下方的间隙 */
+}
+
+/* .box3 类中的.image-container样式 */
+.box3 .image-container {
+  position: relative; /* 相对定位 */
+  height: 320px; /* 高度 */
+}
+/* .box3 类中的.image-container下的.plus-sign类的样式，用于显示加号 */
+.box3 .image-container .plus-sign {
+  position: absolute; /* 绝对定位 */
+  top: 50%; /* 顶部位置为50% */
+  left: 50%; /* 左侧位置为50% */
+  transform: translate(-50%, -50%); /* 通过变换使加号居中 */
+  font-size: 30px; /* 字体大小为30px */
+  color: white; /* 字体颜色为白色 */
+  opacity: 0; /* 初始透明度为0，即完全透明 */
+  pointer-events: none; /* 不影响鼠标事件，使得加号下的元素可被点击 */
+  transition: opacity 0.3s ease; /* 透明度变化的过渡效果 */
+}
+
+/* .box3 类中的.image-container的伪元素::after，用于创建透明蓝色覆盖层 */
+.box3 .image-container::after {
+  content: ""; /* 伪元素的内容为空 */
+  position: absolute; /* 绝对定位 */
+  top: 0; /* 顶部位置为0 */
+  left: 0; /* 左侧位置为0 */
+  right: 0; /* 右侧位置为0 */
+  bottom: 0; /* 底部位置为0 */
+  background-color: rgba(0, 0, 255, 0.3); /* 透明蓝色背景 */
+  opacity: 0; /* 初始透明度为0，即完全透明 */
+  transition: opacity 0.3s ease; /* 透明度变化的过渡效果 */
+  pointer-events: none; /* 不影响鼠标事件 */
+}
+
+/* .box3 类中的.image-container在鼠标悬停时的样式，用于显示加号和覆盖层 */
+.box3 .image-container:hover .plus-sign,
+.box3 .image-container:hover::after {
+  opacity: 1; /* 透明度变为1，即完全可见 */
+}
+
+/* .ckxm类的样式，用于创建按钮 */
+.ckxm {
+  display: inline-block; /* 行内块级元素 */
+  padding: 15px 60px; /* 内边距 */
+  background: linear-gradient(to bottom, #92dea7, #45d745); /* 渐变背景色 */
+  color: white; /* 字体颜色 */
+  border: 2px solid black; /* 边框 */
+  border-radius: 25px; /* 圆角边框 */
+  font-size: 16px; /* 字体大小 */
+  text-decoration: none; /* 去除下划线 */
+  transition: background-color 0.3s ease, border-color 0.3s ease; /* 过渡效果 */
+  align-items: center; /* 垂直居中 */
+  margin-bottom: 36px; /* 下边距 */
+}
+.timeline-container {
+  width: 80%;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+}
+
+.timeline-content-container {
+  display: flex;
+  align-items: center; /* 确保内容居中对齐 */
+  transition: transform 0.3s ease; /* 平滑滚动 */
+  width: 100%; /* 调整为100%，以适应父容器宽度 */
+  overflow-x: auto; /* 允许水平滚动 */
+  scroll-behavior: smooth; /* 启用平滑滚动 */
+}
+
+.timeline-content {
+  box-sizing: border-box;
+  padding: 0 20px; /* 内容的内边距 */
+  text-align: center;
+  cursor: pointer; /* 鼠标悬停时更改为指针 */
+  flex-shrink: 0; /* 防止内容缩小 */
+  width: calc(33.33% - 40px); /* 调整以适应容器和内边距 */
+}
+
+/* .ckxm类在鼠标悬停时的样式，改变背景色 */
+.ckxm:hover {
+  background: linear-gradient(to bottom, #bfffd5, #3acc3a); /* 渐变背景色 */
+}
+footer
+{
+  background-color: #f2f3f9;
+  padding-top: 100px;
+  padding-bottom: 30px;
+}
+footer p
+{
+  color: #A1A2A5;
+}
+.gu9
+{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #f2f3f9;
+  height: 500px;
+}
+.gu9 h1
+{
+  font-size: 25px;
+  padding-bottom: 20px;
+}
+.gu9 div
+{
+  margin-bottom: 20px;
+}
+.gu9-1
+{
+  width: 400px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.gu9-1 p
+{
+  font-size: 19px;
+  color: #A1A2A5;
+  font-weight: 300;
+}
+.gu9-2
+{
+  width: 300px;
+}
+.gu9-2 li
+{
+  padding-left: 10px;
+  padding-bottom: 20px;
+}
+.gu9-2 i
+{
+  color: #A1A2A5;
+}
+.gu9-2 a
+{
+  color: #50E590;
+  padding-left: 20px;
+  font-size: 19px;
+  font-weight: 200;
+}
+.gu9-2 a:hover
+{
+  color: black;
+}
+.gu9-3
+{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  width: 500px;
+  padding-right: 80px;
+}
+.gu9-3 img
+{
+  height: 150px;
+  width: 150px;
+  object-fit: cover;
+}
+.gu9-3 div
+{
+  overflow: hidden;
+}
+.gu9-3 img:hover {
+  transform: scale(1.1);
+  /* 鼠标悬浮时放大图片 */
+  filter: brightness(90%);
+  /* 鼠标悬浮时降低亮度，实现变暗效果 */
+}
+.gu9-4
+{
+  width: 400px;
+}
+.gu9-4 p
+{
+  font-size: 19px;
+  font-weight: 300;
+}
+.gu9-4 input
+{
+  width: 300px;
+  height: 50px;
+  border-radius: 30px;
+  padding-left: 20px;
+  font-size: 20px;
+  font-weight: 300;
+  border: none;
+  color: #A1A2A5;
+}
+.gu9-4 button
+{
+  color: white;
+  position: absolute;
+  background-color: #51E590;
+  border-radius: 30px;
+  border: 0;
+  height: 52px;
+  width: 150px;
+  right: 50px;
+}
+.gu9-4 button:hover
+{
+  color: white;
+  position: absolute;
+  background-color: #3590C4;
+  border-radius: 30px;
+  border: 0;
+  height: 52px;
+  width: 150px;
+  right: 50px;
+}
+.gu9-5
+{
+  padding-left: 10px;
+  font-size: 19px;
+  font-weight: 300;
+}
+#back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #3590C4;
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  opacity: 0; /* 初始透明度为0 */
+  transform: translateY(100%); /* 初始位置在视口外 */
+  transition: opacity 0.3s ease, transform 0.3s ease; /* 过渡效果 */
+  z-index: 1000;
+}#back-to-top:hover {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #51E590;
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  opacity: 0; /* 初始透明度为0 */
+  transform: translateY(100%); /* 初始位置在视口外 */
+  transition: opacity 0.3s ease, transform 0.3s ease; /* 过渡效果 */
+  z-index: 1000;
+}
+#back-to-top.show {
+  opacity: 1; /* 显示按钮 */
+  transform: translateY(0); /* 显示时位置回到正常位置 */
+}
+#back-to-top.hide {
+  opacity: 0; /* 隐藏时透明度为0 */
+  transform: translateY(100%); /* 隐藏时位置移动到视口外 */
+}
